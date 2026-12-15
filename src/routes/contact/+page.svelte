@@ -4,7 +4,6 @@
 		Contact Us
 	</h1>
 
-	<p id="contact-info">
 	<p>
 		Studio Phone: <a href=tel:5182766248>(518) 276-6248</a>
 		<br>
