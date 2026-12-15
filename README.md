@@ -3,7 +3,21 @@ Hello! This is the project page for [WRPI.org](http://wrpi.org), the website for
 located in Troy, NY. We broadcast on 91.5 FM in a ~75-mile radius out from our transmitter in North Greenbush. If you'd like to contribute to the project, read on.
 Keep it locked!
 
-## How to Run
+## How to Run (Production)
+Install the required dependencies:
+```
+npm install
+```
+Build the project:
+```
+npm run build
+```
+Run the production instance:
+```
+node build/index.js
+```
+
+## How to Run (Development)
 Install the required dependencies:
 ```
 npm install
