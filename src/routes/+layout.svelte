@@ -142,6 +142,7 @@
 	<audio
 		id="player"
 		src="https://stream.wrpi.org/mp3-320.mp3"
+                preload="none"
 	></audio>
 
 	<input
