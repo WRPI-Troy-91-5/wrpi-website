@@ -135,10 +135,8 @@
 
 <div class="alert-banner"><p>We are currently off-air on FM due to some technical difficulties with our antenna. The webstream is still up and running for the time being. We're on it!</p></div>
 
-<div class="h-full w-full">
+<div class="h-full w-full" id="page_content">
 	{@render children()}
-</div>
-
 
 <div id="audio-player">
 	<audio
@@ -227,4 +225,5 @@
 		<br />
 		Visit the project to learn more and contribute!
 	</div>
-</footer>
+    </footer>
+</div>

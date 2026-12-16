@@ -43,3 +43,8 @@ a:visited {
     max-width: 495px;
     border-radius: 5px;
 }
+
+#page_content {
+    display: flex;
+    flex-direction: column;
+}
