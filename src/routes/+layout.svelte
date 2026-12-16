@@ -137,8 +137,6 @@
 
 <div class="h-full w-full" id="page_content">
 	{@render children()}
-</div>
-
 
 <div id="audio-player">
 	<audio
@@ -227,4 +225,5 @@
 		<br />
 		Visit the project to learn more and contribute!
 	</div>
-</footer>
+    </footer>
+</div>
