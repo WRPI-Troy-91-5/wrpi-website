@@ -7,6 +7,7 @@
     background-color: #231f20ff;
     gap: 25px;
     padding: 10px 0 10px 1em;
+    margin-top: auto;
 }
 
 #audio-player #playpause {
